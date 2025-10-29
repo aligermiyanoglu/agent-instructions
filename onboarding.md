@@ -1,0 +1,5 @@
+Read the entire codebase end-to-end and prepare a handover-ready overview[.]md that clearly explains how the project works, how its modules interact, and how the system is architected. Include a detailed explanation of all 3rd-party integrations, covering what each service is used for, where and how it’s implemented in the code, which environment variables or API keys it requires, and any vendor-lock or migration risks. 
+
+Perform a security and vulnerability audit while reviewing the code: point out any hard-coded secrets, insecure patterns, outdated or risky dependencies, missing validations, permission issues, data-privacy concerns, and recommend concrete fixes that should be implemented. 
+
+Additionally, describe the onboarding and setup process for a new developer, including required tools, environment variables, and potential pitfalls, as well as an overview of the deployment pipeline and infrastructure. Conclude the document with a clear next-steps section outlining the priority actions I should take after taking ownership of the project, highlighting the must-fix items before scaling, and short-, mid- and long-term improvements.
